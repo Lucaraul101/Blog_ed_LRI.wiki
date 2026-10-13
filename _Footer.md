@@ -1,0 +1,1 @@
+Primero lo que hemos ido haciendo es editar el README.md y mediante guardando el cambio con git.
