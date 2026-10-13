@@ -36,7 +36,7 @@ SS
 
 <img width="585" height="163" alt="{739517D2-3961-4353-8240-72A9E98320F8}" src="https://github.com/user-attachments/assets/833e2b9d-1956-422c-a94f-d13fb2927239" />
 
-
+# 1.5 funcionalidades de lo que hace el Flaskr
 
 
 
