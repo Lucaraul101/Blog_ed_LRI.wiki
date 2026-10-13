@@ -36,6 +36,23 @@ SS
 
 <img width="585" height="163" alt="{739517D2-3961-4353-8240-72A9E98320F8}" src="https://github.com/user-attachments/assets/833e2b9d-1956-422c-a94f-d13fb2927239" />
 
+<br>
+<br>
+<br>
+<br>
+
+# 1.4 Flaskr añadir tu nombre 
+
+<img width="901" height="463" alt="{2CECE6BB-D517-463E-B64E-76309BDD1F25}" src="https://github.com/user-attachments/assets/7ec29d71-62f6-4adc-8580-51c9281c1973" />
+
+
+
+<br>
+<br>
+<br>
+<br>
+
+
 # 1.5 funcionalidades de lo que hace el Flaskr
 
 
