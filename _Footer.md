@@ -60,6 +60,9 @@ SS
 <br>
 <br>
 
+<img width="949" height="334" alt="{4935C08C-53AA-49F6-9DBE-D184761C940F}" src="https://github.com/user-attachments/assets/2dcf748b-169b-4cda-a686-7a365cc1d684" />
+
+
 # 1.5 funcionalidades de lo que hace el Flaskr
 
 
