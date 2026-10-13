@@ -43,7 +43,7 @@ SS
 
 # 1.4 Flaskr añadir tu nombre 
 
-<img width="907" height="542" alt="{04E071C5-FF09-4356-9B31-F4B496B3CC7D}" src="https://github.com/user-attachments/assets/e1350c6c-9426-4f9b-a375-7452bbecf70b" />
+<img width="959" height="572" alt="{A202FE13-5DC6-4D90-9EB2-E391A28D5006}" src="https://github.com/user-attachments/assets/75de587c-8134-4f4f-817e-bdddd88609b8" />
 
 
 <br>
