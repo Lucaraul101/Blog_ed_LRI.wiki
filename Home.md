@@ -3,3 +3,8 @@ Welcome to the My document
 [1.1 inicio de temario](https://github.com/Lucaraul101/wiki/wiki/A1S1)
 
 [1.5 funcionalidades](https://github.com/Lucaraul101/wiki/wiki/A1S1#15-funcionalidades-sobre-flaskr)
+
+[1.5 funcionalidades](https://github.com/Lucaraul101/wiki/wiki/A1S1#15-funcionalidades-sobre-flaskr)
+
+
+[1.5 funcionalidades](https://github.com/Lucaraul101/wiki/wiki/A1S1#15-funcionalidades-sobre-flaskr)
