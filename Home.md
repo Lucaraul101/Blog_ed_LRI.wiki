@@ -8,4 +8,4 @@ Welcome to the My document
 
 [1.4 Flaskr añadir tu nombre](https://github.com/Lucaraul101/wiki/wiki/A1S1#14-flaskr-a%C3%B1adir-tu-nombre)
 
-[1.5 funcionalidades](https://github.com/Lucaraul101/wiki/wiki/A1S1#16-funcionalidades-sobre-flaskr)
+[1.5 funcionalidades](https://github.com/Lucaraul101/wiki/wiki/A1S1#15-funcionalidades-sobre-flaskr)
