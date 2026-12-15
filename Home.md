@@ -1,4 +1,4 @@
-Welcome to the My document
+Bienvenido a mi documento
 
 [1.1 inicio de temario](https://github.com/Lucaraul101/wiki/wiki/A1S1)
 
